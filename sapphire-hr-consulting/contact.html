@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Your HR Partner: We specialize in providing comprehensive HR solutions"
+    />
+    <link rel="icon" type="image/png" href="assets/logo/white-w-bluebgc.png" />
+    <link rel="stylesheet" href="style.css" />
+
+    <style>
+      /* Contact page specific styles */
+      .contact-container {
+        max-width: 600px;
+        margin: 60px auto;
+        padding: 40px;
+        background-color: #f9fafb;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      }
+
+      .contact-container h2 {
+        font-size: 32px;
+        font-weight: 700;
+        color: #1f2937;
+        margin-bottom: 10px;
+      }
+
+      .contact-subtitle {
+        color: #6b7280;
+        margin-bottom: 30px;
+        font-size: 16px;
+      }
+
+      .form-group {
+        margin-bottom: 24px;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .form-group label {
+        font-weight: 600;
+        color: #1f2937;
+        margin-bottom: 8px;
+        font-size: 14px;
+      }
+
+      .form-group input,
+      .form-group textarea {
+        padding: 12px;
+        border: 1px solid #e5e7eb;
+        border-radius: 6px;
+        font-family: var(--font-primary);
+        font-size: 16px;
+        color: #1f2937;
+        transition: all 0.3s ease;
+      }
+
+      .form-group input:focus,
+      .form-group textarea:focus {
+        outline: none;
+        border-color: #0052cc;
+        box-shadow: 0 0 0 3px rgba(0, 82, 204, 0.1);
+      }
+
+      .form-group textarea {
+        resize: vertical;
+        min-height: 120px;
+      }
+
+      #contactForm button {
+        width: 100%;
+        padding: 14px;
+        background-color: #0052cc;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-weight: 600;
+        font-size: 16px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+      }
+
+      #contactForm button:hover {
+        background-color: #003d99;
+        box-shadow: 0 4px 12px rgba(0, 82, 204, 0.3);
+        transform: translateY(-2px);
+      }
+
+      #responseMessage {
+        margin-top: 20px;
+        padding: 16px;
+        border-radius: 6px;
+        font-weight: 500;
+        text-align: center;
+        display: none;
+      }
+
+      #responseMessage.show {
+        display: block;
+      }
+
+      #responseMessage.success {
+        background-color: #d1fae5;
+        color: #065f46;
+        border: 1px solid #6ee7b7;
+      }
+
+      #responseMessage.error {
+        background-color: #fee2e2;
+        color: #991b1b;
+        border: 1px solid #fca5a5;
+      }
+    </style>
+
+    <script src="mobile.js"></script>
+    <title>Sapphire HR</title>
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="header" id="header">
+      <nav class="navbar" id="navbar">
+        <div class="container" id="navbar-container">
+          <div class="logo" id="logo">
+            <h1 class="logo-text">
+              <a href="home.html" class="logo-link"
+                ><img
+                  src="assets/logo/blue-logo-nbg.png"
+                  alt="Sapphire HR Logo"
+                  class="logo-image"
+              /></a>
+            </h1>
+          </div>
+
+          <!-- Hamburger Menu Toggle Button -->
+          <button
+            class="hamburger"
+            id="hamburger-menu"
+            aria-label="Toggle navigation menu"
+          >
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </button>
+
+          <ul class="page-links" id="page-links">
+            <li class="nav-item">
+              <a href="home.html" class="nav-link">Home</a>
+            </li>
+            <li class="nav-item">
+              <a href="about.html" class="nav-link">About</a>
+            </li>
+            <li class="nav-item">
+              <a href="services.html" class="nav-link">Services</a>
+            </li>
+            <li class="nav-item">
+              <a href="contact.html" class="nav-link cta-button">Contact Us</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <!--Main Content-->
+    <main id="main-content">
+      <div class="contact-container">
+        <h2>Get In Touch</h2>
+        <p class="contact-subtitle">
+          Have questions? We'd love to hear from you. Send us a message and
+          we'll respond as soon as possible.
+        </p>
+
+        <form method="post" action="process_form.php" id="contactForm">
+          <div class="form-group">
+            <label for="fname">First Name:</label> <br />
+            <input
+              name="fname"
+              for="fname"
+              type="text"
+              id="fname"
+              placeholder="Enter your first name"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="surname">Surname:</label> <br />
+            <input
+              name="surname"
+              id="surname"
+              for="surname"
+              type="text"
+              placeholder="Enter your last name"
+              required
+            />
+          </div>
+          <br />
+          <br />
+
+          <div class="form-group">
+            <label for="company">Company Name:</label> <br />
+            <input name="company" id="company" for="company" type="text" />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email:</label> <br />
+            <input
+              name="email"
+              id="email"
+              for="email"
+              type="email"
+              placeholder="Enter your email address"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number</label> <br />
+            <input
+              name="phone"
+              id="phone"
+              for="phone"
+              type="tel"
+              placeholder="e.g +234 xxx xxx 1234"
+            />
+          </div>
+
+          <!--<label for="service">What would you like us to do</label> <br />
+            <input name="service" for="service" type="checkbox" /> Strategic HR
+            Consulting
+            <br />
+            <br />-->
+
+          <div class="form-group">
+            <label for="comments"
+              >Describe your problem or enter any questions you have</label
+            >
+            <textarea rows="10" cols="40" id="comments"></textarea>
+          </div>
+
+          <button type="submit">Send Message</button>
+        </form>
+
+        <div id="responseMessage"></div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="footer">
+      <div class="footer-container" id="footer-content">
+        <!-- LEFT: LOGO -->
+        <div class="footer-section footer-logo" id="footer-logo">
+          <a href="home.html" class="footer-logo-link">
+            <img
+              src="assets/logo/white-logo-nbg.png"
+              alt="Sapphire HR Logo"
+              class="footer-logo-image"
+            />
+          </a>
+        </div>
+
+        <!-- CENTER: SITEMAP -->
+        <div class="footer-section footer-sitemap" id="footer-sitemap">
+          <h3 class="footer-sitemap-title">Quick Links</h3>
+          <ul class="footer-sitemap-list">
+            <li><a href="home.html" class="footer-link">Home</a></li>
+            <li><a href="about.html" class="footer-link">About</a></li>
+            <li><a href="services.html" class="footer-link">Services</a></li>
+
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- RIGHT: CONTACT ICONS & INFO -->
+        <div class="footer-section footer-contact" id="footer-contact">
+          <h3 class="footer-contact-title">Contact Us</h3>
+          <div class="footer-contact-items">
+            <a
+              href="mailto:sapphirehrconsulting2025@gmail.com"
+              class="footer-contact-item"
+              title="Email"
+            >
+              <span class="footer-icon">✉️</span>
+              <span class="footer-contact-text">Email</span>
+            </a>
+            <a
+              href="tel:+2349122078763"
+              class="footer-contact-item"
+              title="Phone"
+            >
+              <span class="footer-icon">📞</span>
+              <span class="footer-contact-text">Phone</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- FOOTER BOTTOM: COPYRIGHT -->
+      <div class="footer-bottom" id="footer-bottom">
+        <p class="copyright-text">
+          All Rights Reserved © 2026 Sapphire HR Consulting
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

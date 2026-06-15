@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Your HR Partner: We specialize in providing comprehensive HR solutions"
+    />
+    <link rel="icon" type="image/png" href="assets/logo/white-w-bluebgc.png" />
+    <link rel="stylesheet" href="style.css" />
+
+    <style>
+      /*
+        ====================
+        MISSION
+        SECTION
+        ====================
+        */
+      .mission-section {
+        padding: 80px 20px;
+        background-color: var(--white);
+        border-top: 4px solid var(--primary-color);
+      }
+
+      #mission-section {
+        background-color: var(--white);
+      }
+
+      .mission-container {
+        max-width: 800px;
+        margin: 0 auto;
+        text-align: center;
+      }
+
+      .mission-title {
+        font-size: 36px;
+        font-weight: 700;
+        color: var(--text-color);
+        margin-bottom: 24px;
+        line-height: 1.2;
+      }
+
+      .mission-description {
+        font-size: 18px;
+        color: var(--light-text);
+        line-height: 1.8;
+        max-width: 700px;
+        margin: 0 auto;
+      }
+
+      /* ==================== FOUNDER SECTION ==================== */
+      .founder-section {
+        padding: 80px 20px;
+        background: linear-gradient(135deg, #f0f4ff 0%, var(--light-bg) 100%);
+      }
+
+      #founder-section {
+        background: linear-gradient(135deg, #f0f4ff 0%, var(--light-bg) 100%);
+      }
+
+      .founder-container {
+        max-width: 1000px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+        align-items: center;
+      }
+
+      .founder-image-wrapper {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .founder-profile-image {
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+        border-radius: var(--border-radius);
+        box-shadow: var(--shadow-lg);
+        object-fit: cover;
+      }
+
+      .founder-content {
+        padding: 20px;
+      }
+
+      .founder-title {
+        font-size: 32px;
+        font-weight: 700;
+        color: var(--text-color);
+        margin-bottom: 24px;
+        line-height: 1.2;
+      }
+
+      .founder-description {
+        font-size: 16px;
+        color: var(--light-text);
+        line-height: 1.8;
+      }
+
+      /* ==================== RESPONSIVE MISSION & FOUNDER ==================== */
+      @media (max-width: 768px) {
+        .mission-title {
+          font-size: 28px;
+        }
+
+        .founder-container {
+          grid-template-columns: 1fr;
+          gap: 40px;
+        }
+
+        .founder-title {
+          font-size: 24px;
+        }
+
+        .founder-profile-image {
+          max-width: 300px;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .mission-section {
+          padding: 60px 15px;
+        }
+
+        .founder-section {
+          padding: 60px 15px;
+        }
+
+        .mission-title {
+          font-size: 24px;
+        }
+
+        .mission-description {
+          font-size: 16px;
+        }
+
+        .founder-title {
+          font-size: 20px;
+        }
+
+        .founder-description {
+          font-size: 14px;
+        }
+      }
+    </style>
+
+    <script src="mobile.js"></script>
+    <title>Sapphire HR</title>
+  </head>
+  <body>
+    <!-- HEADER AND NAV-BAR-->
+    <header class="header" id="header">
+      <nav class="navbar" id="navbar">
+        <div class="container" id="navbar-container">
+          <div class="logo" id="logo">
+            <h1 class="logo-text">
+              <a href="home.html" class="logo-link"
+                ><img
+                  src="assets/logo/blue-logo-nbg.png"
+                  alt="Sapphire HR Logo"
+                  class="logo-image"
+              /></a>
+            </h1>
+          </div>
+
+          <!-- Hamburger Menu Toggle Button -->
+          <button
+            class="hamburger"
+            id="hamburger-menu"
+            aria-label="Toggle navigation menu"
+          >
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </button>
+          <ul class="page-links" id="page-links">
+            <li class="nav-item">
+              <a href="home.html" class="nav-link">Home</a>
+            </li>
+            <li class="nav-item">
+              <a href="about.html" class="nav-link active">About</a>
+            </li>
+            <li class="nav-item">
+              <a href="services.html" class="nav-link">Services</a>
+            </li>
+            <li class="nav-item">
+              <a href="contact.html" class="nav-link cta-button">Contact Us</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <!--Main Content-->
+    <main id="main-content">
+      <!--mission section-->
+      <section class="mission-section" id="mission-section">
+        <div class="mission-container">
+          <h2 class="mission-title">Our Mission</h2>
+          <p class="mission-description">
+            We are committed to optimizing workplace efficiency, compliance, and
+            employee satisfaction to drive business success.
+          </p>
+        </div>
+      </section>
+
+      <!--founder section-->
+      <section class="founder-section" id="founder-section">
+        <div class="founder-container">
+          <div class="founder-image-wrapper">
+            <img
+              src="assets/founder/headshot.jpeg"
+              alt="Headshot of the founder, Dr. Ruth Oyiza Aliyu"
+              class="founder-profile-image"
+            />
+          </div>
+          <div class="founder-content">
+            <h2 class="founder-title">Meet Our Founder</h2>
+            <p class="founder-description">
+              Dr. Ruth Oyiza Aliyu is a Talent Acquisition and Strategic HR
+              Expert with over 10 years of experience in the Human Resource
+              Industry. She possesses strong business leadership, strategic
+              thinking, and team leadership competencies, with expertise in
+              interpreting and executing business strategies to achieve
+              organizational objectives.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="footer">
+      <div class="footer-container" id="footer-content">
+        <!-- LEFT: LOGO -->
+        <div class="footer-section footer-logo" id="footer-logo">
+          <a href="home.html" class="footer-logo-link">
+            <img
+              src="assets/logo/white-logo-nbg.png"
+              alt="Sapphire HR Logo"
+              class="footer-logo-image"
+            />
+          </a>
+        </div>
+
+        <!-- CENTER: SITEMAP -->
+        <div class="footer-section footer-sitemap" id="footer-sitemap">
+          <h3 class="footer-sitemap-title">Quick Links</h3>
+          <ul class="footer-sitemap-list">
+            <li><a href="home.html" class="footer-link">Home</a></li>
+            <li><a href="about.html" class="footer-link">About</a></li>
+            <li><a href="services.html" class="footer-link">Services</a></li>
+
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- RIGHT: CONTACT ICONS & INFO -->
+        <div class="footer-section footer-contact" id="footer-contact">
+          <h3 class="footer-contact-title">Contact Us</h3>
+          <div class="footer-contact-items">
+            <a
+              href="mailto:sapphirehrconsulting2025@gmail.com"
+              class="footer-contact-item"
+              title="Email"
+            >
+              <span class="footer-icon">✉️</span>
+              <span class="footer-contact-text">Email</span>
+            </a>
+            <a
+              href="tel:+2349122078763"
+              class="footer-contact-item"
+              title="Phone"
+            >
+              <span class="footer-icon">📱</span>
+              <span class="footer-contact-text">Phone</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- FOOTER BOTTOM: COPYRIGHT -->
+      <div class="footer-bottom" id="footer-bottom">
+        <p class="copyright-text">
+          All Rights Reserved © 2026 Sapphire HR Consulting
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
